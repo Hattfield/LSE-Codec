@@ -1,0 +1,32 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+dist/
+*.egg-info/
+
+# Environments
+.venv/
+venv/
+env/
+
+# Checkpoints, logs, and data
+checkpoints/
+logs/
+*.model
+*.pth
+*.pt
+*.ckpt
+*.log
+nohup.out
+data/
+datasets/
+
+# IDE & OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
