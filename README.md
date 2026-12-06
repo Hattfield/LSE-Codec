@@ -88,7 +88,7 @@ Download the pretrained LSE-Codec weights and place the `.model` file under `./c
 
 | Model | Download | Notes |
 | :--- | :--- | :--- |
-| **LSE-Codec (`lse_codec.model`)** | [Baidu Netdisk](https://pan.baidu.com/s/1T278Nt8vWgEeE1QMHfN5Sw?pwd=qmzs) | Compatible with `LSECodec` / `PFModel` state dicts |
+| **LSE-Codec (`lse_codec.model`)** | [Baidu Netdisk](https://pan.baidu.com/s/1T278Nt8vWgEeE1QMHfN5Sw?pwd=qmzs) | Compatible with `LSECodec` state dicts |
 
 ---
 
