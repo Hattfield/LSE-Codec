@@ -88,7 +88,7 @@ pip install -r requirements.txt
 
 | 模型 | 下载方式 | 说明 |
 | :--- | :--- | :--- |
-| **LSE-Codec (`lse_codec.model`)** |  [百度网盘](https://pan.baidu.com/s/1T278Nt8vWgEeE1QMHfN5Sw?pwd=qmzs) | 完全兼容原有 `PFModel` 权重字典 |
+| **LSE-Codec (`lse_codec.model`)** |  [百度网盘](https://pan.baidu.com/s/1T278Nt8vWgEeE1QMHfN5Sw?pwd=qmzs) | 完全兼容原有权重字典 |
 
 ---
 
